@@ -30,7 +30,7 @@ Currently focused on growing my technical skills and becoming a better version o
 
 03 --Hackathons
 -
-What makes me want to join a hackathon is simply my curiosity about the problems people face in their daily lives and how we can use technology to help solve them.\
+What makes me want to join a hackathon is simply my curiosity about the problems people face in their daily lives and how we can use technology to help solve them.
 | Competition | Description |
 | --- | --- |
 | UM Hackathon 2026 (Participant) | AI-powered credit scoring and loan decision platform |
